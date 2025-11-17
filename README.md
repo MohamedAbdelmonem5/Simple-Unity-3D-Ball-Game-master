@@ -15,8 +15,5 @@ A simple 3D ball game made with **Unity** where players control a ball to naviga
 - **C#** for scripting  
 - **GitHub** for version control  
 
-## 🚀 **How to Run**
 
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/yourusername/your-repo-name.git
+
